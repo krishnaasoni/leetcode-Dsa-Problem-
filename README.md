@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/1020-number-of-enclaves) |
 | [1122-relative-sort-array](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/1122-relative-sort-array) |
 | [1254-number-of-closed-islands](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/1254-number-of-closed-islands) |
+| [1357-apply-discount-every-n-orders](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/1357-apply-discount-every-n-orders) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/1480-running-sum-of-1d-array) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0451-sort-characters-by-frequency) |
 | [0771-jewels-and-stones](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0771-jewels-and-stones) |
 | [1122-relative-sort-array](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/1122-relative-sort-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/1357-apply-discount-every-n-orders) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 ## Bit Manipulation
 |  |
@@ -357,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0232-implement-queue-using-stacks) |
+| [1357-apply-discount-every-n-orders](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/1357-apply-discount-every-n-orders) |
 ## Bracket Sequences
 |  |
 | ------- |
