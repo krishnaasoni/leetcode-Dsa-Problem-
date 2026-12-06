@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0071-simplify-path) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0012-integer-to-roman) |
+| [0020-valid-parentheses](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0071-simplify-path) |
 | [0224-basic-calculator](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0224-basic-calculator) |
@@ -367,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0020-valid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Quickselect
 |  |
