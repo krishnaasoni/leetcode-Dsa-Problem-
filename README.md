@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1572-matrix-diagonal-sum](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/1572-matrix-diagonal-sum) |
 | [1732-find-the-highest-altitude](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/1732-find-the-highest-altitude) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2104-sum-of-subarray-ranges](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/2104-sum-of-subarray-ranges) |
 | [2574-left-and-right-sum-differences](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/2574-left-and-right-sum-differences) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -148,11 +149,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0402-remove-k-digits) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2104-sum-of-subarray-ranges](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0042-trapping-rain-water) |
 | [0402-remove-k-digits](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/0402-remove-k-digits) |
+| [2104-sum-of-subarray-ranges](https://github.com/krishnaasoni/leetcode-Dsa-Problem-/tree/master/2104-sum-of-subarray-ranges) |
 ## Math
 |  |
 | ------- |
